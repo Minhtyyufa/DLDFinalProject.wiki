@@ -1,2 +1,1 @@
-Full Circuit Diagram
-![](https://github.com/Minhtyyufa/DLDFinalProject/blob/master/dld-final-sche.pdf)
+For full circuit diagram, please view: https://github.com/Minhtyyufa/DLDFinalProject/blob/master/dld-final-sche.pdf
