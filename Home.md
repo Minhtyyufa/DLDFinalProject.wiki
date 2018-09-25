@@ -1,3 +1,3 @@
-Welcome to the DLDFinalProject wiki!
+Hi, for my final project for Digital Logic Design, my partner and I created a Morse code decoder that would take a user's input in Morse code and translate it to letters. The input that the user can put in is any string of Morse Code, including spaces, of any length, up to 127 characters. Once the user has finished entering their string, they should put in a null character, signifying that they have finished. This null character is given by a dot-dash-dot-dot-dot. Once the user has finished their input, they can press a button that will scroll their message through 5 14-segment displays. 
 ![Project Picture](https://github.com/Minhtyyufa/DLDFinalProject/blob/master/PIC3%20(1).jpg)
 ![Project Picture](https://github.com/Minhtyyufa/DLDFinalProject/blob/master/ANG.jpg)
